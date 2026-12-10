@@ -1,0 +1,9 @@
+EIPASS racconta Nocera - pagina web 3D
+
+Contenuto:
+- index.html    la pagina (con i loghi già inclusi)
+- three.min.js  libreria three.js r128 per la grafica 3D, inclusa per funzionare anche senza internet
+
+Per vederla: apri index.html con Chrome, Edge o Firefox.
+Per pubblicarla sul sito della scuola: carica entrambi i file nella stessa cartella.
+I caratteri (Archivo, Atkinson Hyperlegible) arrivano da Google Fonts: senza internet la pagina usa caratteri di sistema.
